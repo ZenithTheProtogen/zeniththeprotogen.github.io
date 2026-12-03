@@ -1,0 +1,96 @@
+html{
+    background: url("cr.jpeg") no-repeat;
+    z-index: -100;
+    background-color: rgb(59, 28, 4);
+    font-family: "Lato";
+}
+
+nav ul#menuNav{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;    
+    grid-template-areas: 'about control rain dbd';
+    list-style-type: none;
+    padding: 0px;
+    column-gap: 20px;
+}
+
+nav ul#menuNav li{
+    outline: white solid;
+}
+
+nav ul#menuNav li:hover{
+    background: white;
+    color: black;
+}
+
+nav ul#menuNav li#control{
+    background: darkred;
+}
+
+.container{
+    display: flex;
+    flex-flow: row nowrap;
+    width: 90%;
+    height: 100%;
+    align-items: center;
+    font-size: 28px;
+    margin-top: 10%;
+    gap: 200px;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+
+
+body::after {
+    content: "Control";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 300px;
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: rgb(255,0,0);
+    opacity: 1;
+    z-index: 100;
+    animation: strobe 1.5s linear forwards;
+}
+
+
+
+@keyframes strobe {
+    0% {background: black; content: "";}
+    10%, 22% {background: red; content: "";}
+    28%, 42% {background: black; content: "";}
+    48%, 60% {background: red; content: "CONTROL";}
+    75% {background: black; content: ""; opacity: 1;}
+    100% {opacity: 0; content: "";}
+}
+
+
+
+@media(max-width: 480px){
+    
+    .container{
+        display: block;
+        font-size: 20px;
+    }
+
+    body::after {
+    content: "Control";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: rgb(255,0,0);
+    opacity: 1;
+    z-index: 100;
+    animation: strobe 1.5s linear forwards;
+    }
+
+    
+}

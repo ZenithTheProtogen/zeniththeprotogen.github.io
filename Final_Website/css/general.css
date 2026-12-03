@@ -1,0 +1,67 @@
+
+
+body{
+    color: white
+}
+
+nav ul#menuNav{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;    
+    grid-template-areas: 'about control rain dbd';
+    list-style-type: none;
+    padding: 0px;
+    column-gap: 20px;
+}
+
+nav ul#menuNav li{
+    text-align: center;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+
+}
+
+
+div#drop-target p{
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+div#drop-target p a{
+    color: white;
+    text-decoration: none;
+}
+
+footer{
+    position: absolute;
+    text-align: center;
+    bottom: 0px;
+    width: 90%;
+    left: 5%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+aside iframe{
+    outline: white solid 2px;
+    width: 640px;
+    height: 360px;
+}
+
+@media(max-width: 480px){
+    
+    footer{
+        position: static;
+        bottom: 10px;
+    }
+
+    aside iframe{
+    outline: white solid 2px;
+    width: 320px;
+    height: 360px;
+    }
+
+    
+}

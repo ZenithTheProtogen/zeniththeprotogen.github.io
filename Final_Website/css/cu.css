@@ -1,0 +1,61 @@
+html{
+    background: url("cu.jpeg") no-repeat;
+    z-index: -100;
+    background-color: rgb(2, 37, 2);
+}
+
+nav ul#menuNav{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;    
+    grid-template-areas: 'about control rain dbd';
+    list-style-type: none;
+    padding: 0px;
+    column-gap: 20px;
+}
+
+nav ul#menuNav li#cu{
+    background: darkred;
+}
+
+nav ul#menuNav li#about:hover{
+    background: linear-gradient(to right, cyan, magenta, white, magenta, cyan);
+
+
+}
+
+nav ul#menuNav li#control:hover{
+    background: linear-gradient(to right, lightblue, purple);
+
+}
+
+nav ul#menuNav li#rain:hover{
+    background: linear-gradient(to right, white, blue);
+    background-position: 100% 0;
+    transition: background-position 0.5s;    
+    
+}
+
+nav ul#menuNav li#cu:hover{
+    background: linear-gradient(to right, black, blue);
+}
+
+.container{
+    display: flex;
+    flex-flow: row nowrap;
+    width: 90%;
+    height: 100%;
+    align-items: center;
+    font-size: 28px;
+    margin-top: 10%;
+    gap: 200px;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+@media(max-width: 480px){
+    
+    .container{
+        display: block;
+        font-size: 20px;
+    }
+}

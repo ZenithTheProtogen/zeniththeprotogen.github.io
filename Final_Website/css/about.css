@@ -1,0 +1,69 @@
+html{
+    background: linear-gradient(to bottom, pink 75%, rgb(230,230,230));
+    background-size: cover;
+    background-position: center bottom;
+    min-height: 100vh;    
+}
+
+
+div#content{
+   columns: 200px 4;
+   column-gap: 20px;
+}
+
+div#content h1, div#content h2{
+   text-align: center;
+   font-size: 3.5em;
+   letter-spacing: 0.15em;
+}
+
+div#content p{
+   widows: 0;
+   orphans: 0;
+   font-size: 2em;
+}
+
+p,h1,h2{
+    color: linear-gradient(to right, white, pink);
+}
+
+nav ul#menuNav li#about:hover{
+    background: linear-gradient(to right, cyan, magenta, white, magenta, cyan);
+
+
+}
+
+nav ul#menuNav li#control:hover{
+    background: linear-gradient(to right, lightblue, purple);
+
+}
+
+nav ul#menuNav li#rain:hover{
+    background: linear-gradient(to right, white, blue);
+    background-position: 100% 0;
+    transition: background-position 0.5s;    
+    
+}
+
+nav ul#menuNav li#cu:hover{
+    background: linear-gradient(to right, black, blue);
+
+
+}  
+
+nav ul#menuNav li#about{
+    background: darkred;
+}
+
+div#about, div#gaming, div#theatre, div#movies{
+    break-inside: avoid;
+}
+
+a#req{
+    color: black;
+}
+
+@media(max-width:480px){
+
+    
+}
