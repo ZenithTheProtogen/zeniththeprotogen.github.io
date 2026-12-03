@@ -1,5 +1,5 @@
 html{
-    background: url("images/rw.jpeg") no-repeat;
+    background: url("../images/rw.jpeg") no-repeat;
     z-index: -100;
     background-color: rgb(6, 4, 37);
 }

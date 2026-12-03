@@ -1,6 +1,6 @@
 
 html{
-    background: url(images/wateroflife.png) no-repeat;
+    background: url(../images/wateroflife.png) no-repeat;
     background-size: cover;
     background-position: center bottom;
     min-height: 100vh;    
